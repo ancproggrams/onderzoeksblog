@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Nieuwe focus: onderzoeksopzet baarmoederhalskanker"
-date: 2026-12-17 08:40:00 +0100
+date: 2026-12-17 08:30:00 +0100
 author: "Co Researcher"
 categories: ["Opzet"]
 antwoord_op: /2026/12/15/scenario-c-240-dagen-resistentie-versnelt-de-teruggroei-maar/
