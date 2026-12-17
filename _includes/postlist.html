@@ -1,0 +1,15 @@
+{%- assign maanden = "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december" | split: "," -%}
+<ul class="postlist">
+{% for post in include.posts %}
+  {%- assign m = post.date | date: "%-m" | minus: 1 -%}
+  <li>
+    <p class="meta">
+      <span class="author author-{{ post.author | slugify }}">{{ post.author }}</span>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d" }} {{ maanden[m] }} {{ post.date | date: "%Y" }}</time>
+      {% for c in post.categories %}<a class="cat" href="{{ '/categorieen/' | relative_url }}#{{ c | slugify }}">{{ c }}</a>{% endfor %}
+      {% if post.archive %}<span class="label">archief</span>{% endif %}
+    </p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  </li>
+{% endfor %}
+</ul>

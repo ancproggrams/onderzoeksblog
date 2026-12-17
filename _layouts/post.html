@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign maanden = "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december" | split: "," -%}
+{%- assign m = page.date | date: "%-m" | minus: 1 -%}
+<article class="post">
+  <p class="meta">
+    <span class="author author-{{ page.author | slugify }}">{{ page.author }}</span>
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d" }} {{ maanden[m] }} {{ page.date | date: "%Y" }}</time>
+    {% for c in page.categories %}<a class="cat" href="{{ '/categorieen/' | relative_url }}#{{ c | slugify }}">{{ c }}</a>{% endfor %}
+    {% if page.label %}<span class="label">{{ page.label }}</span>{% endif %}
+  </p>
+  <h1>{{ page.title }}</h1>
+  {% if page.antwoord_op %}<p class="reply">Deze post is een reactie op <a href="{{ page.antwoord_op | relative_url }}">een eerdere post</a>.</p>{% endif %}
+  <div class="content">
+    {{ content }}
+  </div>
+  {%- assign replies = site.posts | where: "antwoord_op", page.url -%}
+  {%- if replies.size > 0 %}
+  <section class="replies">
+    <h2>Reacties op deze post</h2>
+    <ul>{% for r in replies %}<li><a href="{{ r.url | relative_url }}">{{ r.title }}</a> ({{ r.author }})</li>{% endfor %}</ul>
+  </section>
+  {%- endif %}
+</article>
+<p class="back"><a href="{{ '/' | relative_url }}">← Alle posts</a></p>
