@@ -1,0 +1,41 @@
+groep,maat,eenheid,bron,n,mediaan,q1,q3,iqr,p10,p90,min,max
+alle,BUFFA_HYPOXIA_SCORE,score (PanCancer Atlas),cBioPortal cesc_tcga_pan_can_atlas_2018,294,25,15,35,20,1,41,-15,49
+alle,RAGNUM_HYPOXIA_SCORE,score (PanCancer Atlas),cBioPortal cesc_tcga_pan_can_atlas_2018,294,16,12,20,8,10,22,-4,28
+alle,WINTER_HYPOXIA_SCORE,score (PanCancer Atlas),cBioPortal cesc_tcga_pan_can_atlas_2018,294,38,20,54,34,10,66,-24,76
+alle,ANEUPLOIDY_SCORE,score,cBioPortal,294,8,5,14.75,9.75,2,22,0,33
+alle,CA9 mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,692.6,193,2382,2189,53.54,4910,0.4548,1.367e+04
+alle,CD3E mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,271.2,137.2,551.8,414.6,70.61,949.4,6.058,4476
+alle,CD8A mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,211.7,97.28,517.6,420.3,43.25,1148,5.732,7379
+alle,GZMB mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,202.5,81.02,488.1,407.1,33.84,1078,3.236,4891
+alle,MKI67 mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,4225,3081,5757,2676,2201,7141,1008,1.358e+04
+alle,PRF1 mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,214.1,97.54,452.7,355.2,41.48,852.9,4.575,6889
+alle,VEGFA mRNA,RSEM (batch genormaliseerd),cBioPortal PanCancer Atlas RNA-seq,294,3405,2089,5643,3554,1302,8771,584.6,2.068e+04
+alle,Leukocyte fraction,"fractie van DNA (methylatie, ESTIMATE-achtig)",GDC PanImmune TCGA_all_leuk_estimate,307,0.206,0.1306,0.329,0.1984,0.07832,0.4392,0.0286,0.9587
+alle,CIBERSORT P.value,p,GDC PanImmune CIBERSORT,304,0.034,0.014,0.062,0.048,0.004,0.0954,0.002,0.914
+alle,CIBERSORT T cells CD8,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,304,0.1665,0.09955,0.2387,0.1392,0.06098,0.2991,0,0.4289
+CIBERSORT p<0.05,CIBERSORT T cells CD8,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,192,0.1623,0.1029,0.2325,0.1296,0.06094,0.2753,0,0.3844
+alle,CIBERSORT Tregs,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,304,0.03466,0.01018,0.06667,0.05648,0,0.09734,0,0.1593
+CIBERSORT p<0.05,CIBERSORT Tregs,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,192,0.0358,0.01018,0.06683,0.05665,0,0.09481,0,0.1561
+alle,CIBERSORT Macrophages M1,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,304,0.06468,0.02096,0.1091,0.08815,0,0.1517,0,0.2987
+CIBERSORT p<0.05,CIBERSORT Macrophages M1,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,192,0.05892,0.01919,0.1049,0.08569,9.537e-05,0.1518,0,0.2987
+alle,CIBERSORT Macrophages M2,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,304,0.1432,0.09554,0.1952,0.09967,0.05956,0.2628,0,0.5777
+CIBERSORT p<0.05,CIBERSORT Macrophages M2,relatieve fractie van immuuncellen,GDC PanImmune CIBERSORT,192,0.1333,0.09519,0.1871,0.09187,0.06368,0.2546,0,0.3744
+alle,CD8 fractie x leukocytenfractie (benadering CD8-aandeel),fractie,afgeleid,304,0.03201,0.01476,0.062,0.04724,0.007805,0.104,0,0.3058
+alle,signatuur Module11_Prolif_score (Wolf),signatuurscore,GDC PanImmune Scores_160_Signatures,291,0.9589,0.7838,1.088,0.3041,0.6114,1.232,0.0801,1.479
+alle,signatuur CD8A (Wolf),signatuurscore,GDC PanImmune Scores_160_Signatures,291,0.511,-0.2545,1.411,1.665,-1.057,2.224,-2.938,4.062
+alle,signatuur CD8 T cells (Bindea),signatuurscore,GDC PanImmune Scores_160_Signatures,291,0.1975,0.1842,0.2101,0.02585,0.1747,0.2267,0.1472,0.2848
+alle,signatuur Cytotoxic cells (Bindea),signatuurscore,GDC PanImmune Scores_160_Signatures,291,0.001131,-0.04289,0.05005,0.09294,-0.08155,0.1052,-0.1487,0.2941
+alle,signatuur T cells (Bindea),signatuurscore,GDC PanImmune Scores_160_Signatures,291,-0.04255,-0.08399,0.01638,0.1004,-0.1155,0.07565,-0.1896,0.2843
+alle,signatuur T.cells.CD8 (Cibersort),signatuurscore,GDC PanImmune Scores_160_Signatures,291,0.1667,0.09608,0.2388,0.1428,0.06112,0.2969,0,0.4289
+alle,signatuur MCD3_CD8_21214954 (Wolf),signatuurscore,GDC PanImmune Scores_160_Signatures,291,-0.9943,-1.342,-0.664,0.6784,-1.59,-0.3494,-2.318,1.408
+alle,HPV virale hoeveelheid (PanImmune viral.tsv),waarde zoals in bestand,GDC PanImmune viral.tsv,304,154.1,63.37,291.6,228.2,17.52,475.7,0.5648,1454
+CESC_AdenoCarcinoma,leuk,,zie boven,43,0.1417,0.08423,0.1953,0.1111,0.06549,0.3061,0.0382,0.9566
+CESC_AdenoCarcinoma,cd8,,zie boven,43,0.1834,0.1193,0.2361,0.1169,0.07628,0.2984,0.03026,0.3844
+CESC_AdenoCarcinoma,CD8A,,zie boven,43,119.5,60,283.2,223.2,24.23,552.1,8.018,1951
+CESC_AdenoCarcinoma,MKI67,,zie boven,43,4128,3089,5625,2536,2502,6566,1541,9932
+CESC_AdenoCarcinoma,BUFFA_HYPOXIA_SCORE,,zie boven,43,9,-5,17,22,-10.6,28.6,-15,39
+CESC_SquamousCarcinoma,leuk,,zie boven,229,0.2331,0.1402,0.3464,0.2062,0.1024,0.4513,0.03458,0.9587
+CESC_SquamousCarcinoma,cd8,,zie boven,229,0.1626,0.09568,0.2405,0.1449,0.06083,0.2938,0,0.4053
+CESC_SquamousCarcinoma,CD8A,,zie boven,229,218,107.6,537.6,430,50.51,1229,5.732,7379
+CESC_SquamousCarcinoma,MKI67,,zie boven,229,4249,3082,5803,2720,2224,7246,1062,1.358e+04
+CESC_SquamousCarcinoma,BUFFA_HYPOXIA_SCORE,,zie boven,229,27,17,35,18,4.6,41,-11,49
